@@ -7,7 +7,7 @@ Met Vue kun je componenten inladen zonder de pagina hoeven te verversen. Compone
 
 ## Concept
 **Hoofdvraag**
-
+ 
 _Zijn er maskers van vroeger die nu juist hip kunnen zijn?_
 
 **Doelgroep**
@@ -28,8 +28,15 @@ _Zijn er maskers van vroeger die nu juist hip kunnen zijn?_
 * Protesten
 * Overval
 
-**Systeem**
-* Je kan maskers opslaan in je collectie om te vergelijken
-* Categorieën bepalen groepering
-* * Maskers worden getoond op basis van opgeslagen maskers van andere
-
+## Systeem
+**Gewilde Functionaliteiten**
+* Een laad meer knop na elke 20 maskers die 20 maskers meer inlaad
+* Maskers opslaan en vergelijken met elkaar
+* Sorteren op:
+* * Uit welke tijd het masker komt
+* * Cultuur
+* Categorieën
+* * Populariteit (Maskers worden getoond op basis van opgeslagen maskers van andere)
+* * Cultuur
+* * Herkomst
+* * Nu te zien
