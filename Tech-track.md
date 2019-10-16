@@ -1,0 +1,1 @@
+Eerste twee weken hebben wij ons bezig gehouden met [frontend applications](google.com)
