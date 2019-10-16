@@ -41,4 +41,4 @@ _Zijn er maskers van vroeger die nu juist hip kunnen zijn?_
 * * Nu te zien
 
 ## Schets ## 
-￼![Concept schets Maskers van Toen](https://drive.google.com/file/d/1rtOQNjnLpn2wKjHMV2l7IKhmtz4lyAaP/view?usp=sharing)
+￼![Concept schets Maskers van Toen](https://lh4.googleusercontent.com/-ITJu3SPeTHlOnCe74eihoDwwUm25AyFX4y0Pvf8tuy9zhXnjHUSgn4sWJ1c3rHLSGyHMQ2xzvAv_T8an2j-=w2538-h1450-rw)
