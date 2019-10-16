@@ -7,6 +7,7 @@ Met Vue kun je componenten inladen zonder de pagina hoeven te verversen. Compone
 
 ## Concept
 **Hoofdvraag**
+
 _Zijn er maskers van vroeger die nu juist hip kunnen zijn?_
 
 **Doelgroep**
