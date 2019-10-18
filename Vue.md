@@ -21,9 +21,11 @@ Voor het concept heb ik iets bedacht wat niet persé bereikt hoeft te worden. We
 * Kinderfeestje
 * Koningsdag
 * Verjaardag
+
 **Grappig**
 * Films & Series
 * Gaming
+
 **Maatschappij**
 * Protesten
 * Overval
