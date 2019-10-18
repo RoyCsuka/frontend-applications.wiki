@@ -42,4 +42,4 @@ Voor het concept heb ik de ideale applicatie bedacht maar niet tot in de puntjes
   * Nu te zien
 
 ## Schets ## 
-￼![Concept schets Maskers van Toen](https://lh4.googleusercontent.com/-ITJu3SPeTHlOnCe74eihoDwwUm25AyFX4y0Pvf8tuy9zhXnjHUSgn4sWJ1c3rHLSGyHMQ2xzvAv_T8an2j-=w2538-h1450-rw)
+￼![Concept schets Maskers van Toen](https://raw.githubusercontent.com/RoyCsuka/assets/master/schets-maskers.JPEG)
