@@ -55,4 +55,10 @@ export default {
 }
 ```
 3. Nu de titels worden uit SPARQL worden gehaald en deze in de console te zien zijn ga ik als eerst de titels proberen te tonen op mijn home pagina.
-4. Styling en HTML opbouw is mijn volgende stap. Hiervoor moet ik de vue componement bewerken en algemene styling in style.scss zetten en specifieke styling voor deze componement in "TheData.vue bestand.
+4. Om de data te kunnen tonen via Vue.js heb ik de regel code hieronder toegevoegd. Door wat te google'en kwam eruit om data te kunnen tonen [via deze website](https://alligator.io/vuejs/iterating-v-for/).
+```
+<li v-for="item in results">
+    {{ item.title.value }}
+</li>
+```
+5. Styling en HTML opbouw is mijn volgende stap. Hiervoor moet ik de vue componement bewerken en algemene styling in style.scss zetten en specifieke styling voor deze componement in "TheData.vue bestand.
