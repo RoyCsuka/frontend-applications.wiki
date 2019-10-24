@@ -3,5 +3,56 @@ Op deze pagina kun je het proces van Vue.js zien. De struikel blokken die ik heb
 
 ## Eerste grote stappen
 1. Eerst heb ik twee componenten aangemaakt "TheData.vue" en "HelloWorld.vue".
-2. Vervolgens heb ik de data uit de database (SPARQL) proberen te halen via het hulp bestand door gewoon een aantal stukken code te kopiëren en te plakken (A.d.h.v. hulp)
-3. 
+2. Vervolgens heb ik de data uit de database (SPARQL) proberen te halen via het hulp bestand door gewoon een aantal stukken code te kopiëren en te plakken (Met hulp van mijn studiegenoten). Hieronder is de code te zien die een array aan titels m.b.t. maskers laat zien in de console.
+```
+export default {
+    components: {
+        HelloWorld
+    },
+    data () {
+        return {
+          title: "Maskers van Toen",
+          results: []
+        }
+    },
+
+    // FETCH THE DATA
+    mounted () {
+    const url = "https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-14/sparql"
+
+    //Note that the query is wrapped in es6 template strings to allow for easy copy pasting
+    const query = `
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+    PREFIX dc: <http://purl.org/dc/elements/1.1/>
+    PREFIX dct: <http://purl.org/dc/terms/>
+    PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+    PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+    PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+    SELECT * WHERE {
+        ?cho dc:title ?title .
+        OPTIONAL { ?cho dc:description ?desc .}
+        FILTER (CONTAINS (?title, "maskers") OR
+                CONTAINS (?title, "mask")
+        )
+    } LIMIT 50
+    `
+
+    this.runQuery(url, query)
+    },
+    methods :{
+        runQuery(url, query) {
+            fetch(url)
+
+            fetch(url+"?query="+ encodeURIComponent(query) +"&format=json")
+            .then(res => res.json())
+            .then(json => {
+                this.results = json.results.bindings;
+                var results = this.results;
+
+            })
+        }
+    }
+}
+```
+3. Nu de titels worden uit SPARQL worden gehaald en deze in de console te zien zijn ga ik als eerst de titels proberen te tonen op mijn home pagina.
+4. Styling en HTML opbouw is mijn volgende stap. Hiervoor moet ik de vue componement bewerken en algemene styling in style.scss zetten en specifieke styling voor deze componement in "TheData.vue bestand.
