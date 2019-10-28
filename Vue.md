@@ -61,4 +61,5 @@ export default {
     {{ item.title.value }}
 </li>
 ```
-5. Styling en HTML opbouw is mijn volgende stap. Hiervoor moet ik de vue componement bewerken en algemene styling in style.scss zetten en specifieke styling voor deze componement in "TheData.vue bestand.
+5. Om de afbeeldingen in te laden heb ik in SPARQL dit stukje code toegevoegd: _?cho edm:isShownBy ?img ._ en om het te laten werken in Vue.js heb ik dit gevonden om het te laten werken: https://stackoverflow.com/questions/45880956/how-to-use-img-src-in-vue-js
+?. Styling en HTML opbouw is mijn volgende stap. Hiervoor moet ik de vue componement bewerken en algemene styling in style.scss zetten en specifieke styling voor deze componement in "TheData.vue bestand.
