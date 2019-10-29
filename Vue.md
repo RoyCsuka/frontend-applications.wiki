@@ -2,6 +2,7 @@
 Op deze pagina kun je het proces van Vue.js zien. De struikel blokken die ik heb gehad en wat ik geprobeerd heb.
 
 ## Proces
+### Week 1
 1. Eerst heb ik twee componenten aangemaakt "TheData.vue" en "HelloWorld.vue".
 2. Vervolgens heb ik de data uit de database (SPARQL) proberen te halen via het hulp bestand door gewoon een aantal stukken code te kopiëren en te plakken (Met hulp van mijn studiegenoten). Hieronder is de code te zien die een array aan titels m.b.t. maskers laat zien in de console.
 ```
@@ -62,5 +63,8 @@ export default {
 </li>
 ```
 5. Om de afbeeldingen als achtergrond afbeelding in te laden heb ik in SPARQL dit stukje code toegevoegd: ```?cho edm:isShownBy ?img .``` en om het te laten werken in Vue.js heb ik dit gevonden om het te laten werken: https://stackoverflow.com/questions/35242272/vue-js-data-bind-style-backgroundimage-not-working
+### Week 2
+Herfstvakantie.
+### Week 3
 6. Nu ik alle data heb opgehaald is de Styling en HTML opbouw mijn volgende stap.
 7. 29 oktober heb ik gewerkt aan een add class on click functie die ik hier gevonden heb: https://stackoverflow.com/questions/42971081/use-arrow-function-in-vue-computed-does-not-work . Deze functionaliteit heb ik toegepast om on click een container naar links te verplaatsen en de gebruiker door te laten scrollen.
