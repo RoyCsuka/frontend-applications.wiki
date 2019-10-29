@@ -1,9 +1,3 @@
-# Onderzoek
-Hieronder leg ik uit wat Vue mijn begrip is op Vue en waarvoor ik het ga gebruiken.
-
-# Wat is Vue.js?
-Met Vue kun je componenten inladen zonder de pagina hoeven te verversen. Componenten kun je zien als groepen HTML. Met Vue.js maak je je website sneller en zorg je voor verborgen content die ingeladen kan worden zonder een internet verbinding. Vue is een framework die HTML, CSS en JavaScript heeft samengevoegd en als deelblokken inlaad op je pagina.
-
 # Concept
 Voor het concept heb ik iets bedacht wat niet persé bereikt hoeft te worden. Wel ga ik zoveel mogelijk proberen te bouwen en eerst de feature uitwerken die mij het meest intereseerd. Ik heb gekozen om alle soorten maskers te gebruiken als mijn onderwerp om iets uit te werken in VUE in samenwerking met SPARQL.
 
