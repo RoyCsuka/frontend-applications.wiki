@@ -62,5 +62,5 @@ export default {
 </li>
 ```
 5. Om de afbeeldingen als achtergrond afbeelding in te laden heb ik in SPARQL dit stukje code toegevoegd: ```?cho edm:isShownBy ?img .``` en om het te laten werken in Vue.js heb ik dit gevonden om het te laten werken: https://stackoverflow.com/questions/35242272/vue-js-data-bind-style-backgroundimage-not-working
-6. Nu ik alle data heb opgehaald is de Styling en HTML opbouw mijn volgende stap. Dit ga ik allemaal een SCSS bestand verwerken omdat het 
-7. 
+6. Nu ik alle data heb opgehaald is de Styling en HTML opbouw mijn volgende stap.
+7. 29 oktober heb ik gewerkt aan een add class on click functie die ik hier gevonden heb: https://stackoverflow.com/questions/42971081/use-arrow-function-in-vue-computed-does-not-work . Deze functionaliteit heb ik toegepast om on click een container naar links te verplaatsen en de gebruiker door te laten scrollen.
