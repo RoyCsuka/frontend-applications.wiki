@@ -1,5 +1,5 @@
-# Proces
-Op deze pagina kun je het proces van Vue.js zien. De struikel blokken die ik heb gehad en wat ik geprobeerd heb.
+# Wat is Vue.js?
+Met Vue kun je componenten inladen zonder de pagina hoeven te verversen. Componenten kun je zien als groepen HTML. Met Vue.js maak je je website sneller en zorg je voor verborgen content die ingeladen kan worden zonder een internet verbinding. Vue is een framework die HTML, CSS en JavaScript heeft samengevoegd en als deelblokken inlaad op je pagina.
 
 ## Stappen proces
 Hieronder zal ik per week mijn proces laten zien d.m.v. nummering.
