@@ -1,4 +1,3 @@
-# Concept
 Voor het concept heb ik iets bedacht wat niet persé bereikt hoeft te worden. Wel ga ik zoveel mogelijk proberen te bouwen en eerst de feature uitwerken die mij het meest intereseerd. Ik heb gekozen om alle soorten maskers te gebruiken als mijn onderwerp om iets uit te werken in VUE in samenwerking met SPARQL. Alle maskers zouden een inspiratie bron moeten zijn voor de bezoekers.
 
 ## Hoofdvraag ##
