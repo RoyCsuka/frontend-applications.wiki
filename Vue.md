@@ -1,7 +1,9 @@
 # Proces
 Op deze pagina kun je het proces van Vue.js zien. De struikel blokken die ik heb gehad en wat ik geprobeerd heb.
 
-## Proces
+## Stappen proces
+Hieronder zal ik per week mijn proces laten zien d.m.v. nummering.
+
 ### Week 1
 1. Eerst heb ik twee componenten aangemaakt "TheData.vue" en "HelloWorld.vue".
 2. Vervolgens heb ik de data uit de database (SPARQL) proberen te halen via het hulp bestand door gewoon een aantal stukken code te kopiëren en te plakken (Met hulp van mijn studiegenoten). Hieronder is de code te zien die een array aan titels m.b.t. maskers laat zien in de console.
@@ -66,5 +68,6 @@ export default {
 ### Week 2
 Herfstvakantie.
 ### Week 3
-6. Nu ik alle data heb opgehaald is de Styling en HTML opbouw mijn volgende stap.
-7. 29 oktober heb ik gewerkt aan een add class on click functie die ik hier gevonden heb: https://stackoverflow.com/questions/42971081/use-arrow-function-in-vue-computed-does-not-work . Deze functionaliteit heb ik toegepast om on click een container naar links te verplaatsen en de gebruiker door te laten scrollen.
+6. De data is opgehaald en nu is het tijd voor CSS en HTML. Omdat ik het fijn vindt om in scss te werken heb ik een stukje code toegevoegd in de main.js file ```import './style.scss'``` wat het mogelijk maakt om met scss te werken.
+7. Om te begrijpen hoe je functies verwerkt in Vuejs, heb ik gewerkt aan een simpele "add class on-click" functie die ik hier gevonden heb: https://stackoverflow.com/questions/42971081/use-arrow-function-in-vue-computed-does-not-work. Deze functie heb ik toegepast op de home page knop: "bekijk de collage". Met deze functie scroll je naar de begin sectie.
+8. Volgende functie die ik heb toegevoegd is on scroll de container
