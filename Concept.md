@@ -1,28 +1,11 @@
 # Concept
-Voor het concept heb ik iets bedacht wat niet persé bereikt hoeft te worden. Wel ga ik zoveel mogelijk proberen te bouwen en eerst de feature uitwerken die mij het meest intereseerd. Ik heb gekozen om alle soorten maskers te gebruiken als mijn onderwerp om iets uit te werken in VUE in samenwerking met SPARQL.
+Voor het concept heb ik iets bedacht wat niet persé bereikt hoeft te worden. Wel ga ik zoveel mogelijk proberen te bouwen en eerst de feature uitwerken die mij het meest intereseerd. Ik heb gekozen om alle soorten maskers te gebruiken als mijn onderwerp om iets uit te werken in VUE in samenwerking met SPARQL. Alle maskers zouden een inspiratie bron moeten zijn voor de bezoekers.
 
 ## Hoofdvraag ##
 **Zijn er maskers van vroeger die nu juist hip kunnen zijn?**
 
 ## Doelgroep ##
 **Feestwinkels en de doelgroep hiervan**
-
-## Maskers van vandaag ##
-**Feestgelegenheid**
-* Carnaval
-* Bal of gala
-* Halloween
-* Kinderfeestje
-* Koningsdag
-* Verjaardag
-
-**Grappig**
-* Films & Series
-* Gaming
-
-**Maatschappij**
-* Protesten
-* Overval
 
 ## Systeem
 **Gewilde Functionaliteiten**
@@ -40,7 +23,7 @@ Voor het concept heb ik iets bedacht wat niet persé bereikt hoeft te worden. We
 ## Schets ## 
 ￼![Concept schets Maskers van Toen](https://raw.githubusercontent.com/RoyCsuka/assets/master/schets-maskers.JPEG)
 
-## Eerste feature ##
+## Feature ##
 Voor Vue.js heb ik hieronder een opsommingslijst gemaakt die gaat over wat ik wil gaan leren in dit framework. De volgorde verteld over de interesses die ik heb per feature.
 1. Meer items inladen (zoiets als een [laad meer knop](https://i.stack.imgur.com/hqCe1.jpg) of [Ifinite scrolling](https://www.nngroup.com/articles/infinite-scrolling/))
 2. Lijst sorteren
