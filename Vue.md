@@ -73,3 +73,9 @@ Herfstvakantie.
 8. Volgende functie die ik heb toegevoegd is on scroll de container.
 9. Infinite scrolling heb ik proberen toe te passen door deze tutorial te volgen maar kwam tot geen resultaat. Het probleem lag hem bij mij dat ik deze code niet goed begrijp. https://alligator.io/vuejs/implementing-infinite-scroll/.
 10. Nu ga ik infinite scrolling proberen via deze tutorial: https://medium.com/@fayazara/easiest-way-to-implement-infinite-scroll-in-vue-js-54a0a6c1111. Hier wordt het gedaan via een plug-in.
+11. Na een mislukte poging voor infinite scrolling wil ik mij nu gaan focussen op sorteren. Voor deze optie heb ik de onderstaande tutorials gevolgd:
+- https://laracasts.com/discuss/channels/vue/proper-way-of-sorting-list-in-v-for
+  - Hier lukt het niet omdat 
+- https://jsfiddle.net/Akryum/bLccmg79/
+  - Hier is het ook niet gelukt omdat 
+- Hulp gevraagd en op deze links gekomen: https://stackoverflow.com/questions/6712034/sort-array-by-firstname-alphabetically-in-javascript
