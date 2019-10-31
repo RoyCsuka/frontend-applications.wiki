@@ -1,5 +1,5 @@
-# Stappen proces
-Hieronder zal ik per week mijn proces laten zien d.m.v. een opsomming omdat dit een stapsgewijs proces is geweest.
+# Proces
+Hieronder kun je mijn proces volgen. Welke stappen ik heb gezet en hoe ik tot het resultaat ben gekomen. Ook kun je lezen dat sommige dingen niet gelukt zijn omdat ik Vue nog niet heel goed beheers.
 
 ## Week 1
 ### Componenten aanmaken
