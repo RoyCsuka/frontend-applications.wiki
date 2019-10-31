@@ -73,11 +73,11 @@ Herfstvakantie.
 8. Volgende functie die ik heb toegevoegd is on scroll de container.
 9. Infinite scrolling heb ik proberen toe te passen door deze tutorial te volgen maar kwam tot geen resultaat. Het probleem lag hem bij mij dat ik deze code niet goed begrijp. https://alligator.io/vuejs/implementing-infinite-scroll/.
 10. Nu ga ik infinite scrolling proberen via deze tutorial: https://medium.com/@fayazara/easiest-way-to-implement-infinite-scroll-in-vue-js-54a0a6c1111. Hier wordt het gedaan via een plug-in.
-11. Na een mislukte poging voor infinite scrolling ben ik mij gaan focussen op het sorteren van mijn resultaten. Voor deze optie heb ik de onderstaande tutorials gevolgd:
+11. Na een mislukte poging voor infinite scrolling ben ik mij gaan focussen op het sorteren van mijn resultaten. Voor deze optie heb ik de onderstaande tutorials / oplossingen gevolgd:
 - https://laracasts.com/discuss/channels/vue/proper-way-of-sorting-list-in-v-for
   - Geprobeerd maar kreeg het voor elkaar tot de console. Vanaf hier wist ik niet hoe ik het naar de elementen om moest zetten.
 - https://jsfiddle.net/Akryum/bLccmg79/
   - Hier is het ook niet gelukt omdat 
 - Hulp gevraagd en op deze links gekomen: https://stackoverflow.com/questions/6712034/sort-array-by-firstname-alphabetically-in-javascript
-12. In het combinatie met sorteren wil ik ook dat er een class wordt getoggled op het element (om visueel te laten zien wat er gebeurt). De link hieronder heeft mij verder geholpen om twee functies in een click te verwerken. Link is gevonden door Coen en ik heb zelf de code zo toegepast en omschreven dat het voor mijn applicatie werkt.
+12. In combinatie met sorteren wil ik ook dat er een class wordt getoggled op het element (om visueel te laten zien wat er gebeurt). De link hieronder heeft mij verder geholpen om twee functies in een click te verwerken. Link is gevonden door Coen en ik heb zelf de code zo toegepast en omschreven dat het voor mijn applicatie werkt.
 - https://stackoverflow.com/questions/38744932/how-to-call-multiple-functions-with-click-in-vue
