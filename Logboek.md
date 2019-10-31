@@ -59,7 +59,7 @@ export default {
 Nu de titels worden uit SPARQL worden gehaald en deze in de console te zien zijn ga ik als eerst de titels proberen te tonen op mijn home pagina.
 
 ### Titels tonen in Vue
-Om de data te kunnen tonen via Vue.js heb ik de regel code hieronder toegevoegd. Door wat te google'en heb ik gevonden en begrepen hoe je data te kan tonen in je app [via deze website](https://alligator.io/vuejs/iterating-v-for/). Er wordt ook een for loop uitgevoerd door de data in de <li> tag met ```v-for="item in results"```. 
+Om de data te kunnen tonen via Vue heb ik de regel code hieronder toegevoegd. Door wat te google'en heb ik gevonden en begrepen hoe je data te kan tonen in je app [via deze website](https://alligator.io/vuejs/iterating-v-for/). Er wordt ook een for loop uitgevoerd door de data in de <li> tag met ```v-for="item in results"```. 
 ```
 <li v-for="item in results">
     {{ item.title.value }}
