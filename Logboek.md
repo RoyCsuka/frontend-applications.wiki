@@ -85,9 +85,9 @@ De volgende functie die ik heb toegevoegd is als er gescrollt wordt dat er een c
 ### Sorteren in Vue
 Na een mislukte poging voor infinite scrolling ben ik mij gaan focussen op het sorteren van mijn resultaten. Voor deze optie heb ik de onderstaande tutorials / oplossingen gevolgd:
 - https://laracasts.com/discuss/channels/vue/proper-way-of-sorting-list-in-v-for
-  - Geprobeerd maar kreeg het voor elkaar tot de console. Vanaf hier wist ik niet hoe ik het naar de elementen om moest zetten.
+  - Geprobeerd maar kreeg het voor elkaar tot in de console. Vanaf hier wist ik niet hoe ik elementen moest manipuleren.
 - https://jsfiddle.net/Akryum/bLccmg79/
-  - Hier is het ook niet gelukt omdat 
+  - Hier is het ook niet gelukt omdat ik simpel weg de complete samenwerking van code weer niet begreep.
 - Hulp gevraagd en op deze links gekomen: https://stackoverflow.com/questions/6712034/sort-array-by-firstname-alphabetically-in-javascript
 ### Sorteren on click in Vue
 In combinatie met sorteren wil ik ook dat er een class wordt getoggled op het element (om visueel te laten zien wat er gebeurt). De link hieronder heeft mij verder geholpen om twee functies in een click te verwerken. Link is gevonden door Coen en ik heb zelf de code zo toegepast en omschreven dat het voor mijn applicatie werkt.
