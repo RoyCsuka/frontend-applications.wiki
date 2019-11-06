@@ -2,21 +2,29 @@
 Met Vue kun je componenten inladen zonder de pagina hoeven te verversen. Componenten kun je zien als groepen HTML. Met Vue.js maak je je website sneller en zorg je voor verborgen content die ingeladen kan worden zonder een internet verbinding. Vue is een framework die HTML, CSS en JavaScript heeft samengevoegd en als deelblokken inlaad op je pagina.
 
 # Ervaring & mening over vue
-Over het algemeen is Vue voor mij zeker een vette maar nog een te hoog gegrepen tool. Deze twee weken hebben mij wel laten zien waar ik nog heen wil op het vlak van coderen. Vue is naar mijn mening wel duidelijk en heeft een vrij grote community waardoor je wel veel online kan vinden.
+Over het algemeen is Vue een erg krachtig en simpel framework als JavaScript goed onder de knie hebt. Voor mij is Vue op dit moment te hoog gegrepen. Deze twee weken hebben mij wel laten zien waar ik nog heen wil op het vlak van coderen. Vue is naar mijn mening wel duidelijk en heeft een vrij grote community waardoor je wel veel online kan vinden. Dit maakte het wel makkelijk om een antwoord te vinden maar ook tegelijkertijd moeilijk om het juiste antwoord te vinden.
 
 ## Documentatie
-Als ik deze vanaf het begin goed had doorgenomen en de voorbeelden had gevolgd in het begin zou ik een beter begrip hebben op Vue. Nu heb ik het gevoel dat de basics nog niet volledig begrijp en dan heb ik het over:
-- Functionaliteiten schrijven
+Als ik deze vanaf het begin goed had doorgenomen en de voorbeelden had gevolgd, zou ik een beter begrip hebben op Vue. Nu heb ik het gevoel dat de basics nog niet volledig begrijp en dan heb ik het over:
 - Hoe routing werkt
 - Hoe verschillende states werken en hoe je deze schrijft
+- Hoe je data manipuleert
+- Hoe componenten precies samenwerken
 
 ## Voordelen
 - Grote community
-- Makkelijk te begrijpen zonder veel JavaScript ervaring t.o.v. andere frameworks
+- Makkelijk te begrijpen (leesbaar) zonder veel JavaScript ervaring t.o.v. andere frameworks
 - Alles op een pagina (Structuur, styling en script)
+- Goede documentatie
+- Laat goed zien waar, waarom en wat je precies fout doet op welke regel
 
 ## Nadelen
-- 
+- Vue is een framework gebouwd door een voormalige Google medewerker. Dit is een nadeel omdat het omdat de toekomst van het framework in de handen ligt van een iemand. Het heeft geen back-up als die gene er niet meer is.
+- Als je echt vast komt te zitten duurt het lang voordat je vraag beantwoord wordt omdat de community niet zo groot is als React of Angular.
+- Het is een framework die iets populairder ligt bij de Chinesen t.o.v. React of Angular. Er zijn dan ook aanzienlijk minder Vue-developers in Nederland dan React of Angular.
 
 # Andere frame works
 Vue is ten opzichte van de andere Frameworks waar andere groepen mee hebben gewerkt erg duidelijk en de juiste framework geweest voor zo'n kleine applicatie. Met Vue moet je namelijk veel externe packages inladen via npm die veel frameworks er juist al in hebben verwerkt. Vue geeft je dus niet overbodige packages mee wat vele andere frameworks wel doen. Hierin ben je vrij in wat je wilt toepassen en wat niet.
+
+# Conclusie
+Puntje bij paaltje moet je het framework gebruiken die jouw het beste ligt. Gebruik het framework die het beste past bij het project en waar jij het fijnst in werkt. Uiteindelijk gaat over een persoonlijke voorkeur en de developers zijn keuze in welk framework hij gaat werken. Wel had ik verwacht dat ik er meer uit kon halen maar heb ik wel een klein beetje kunnen proeven hoe het in elkaar steekt. Erg leerzame twee weken!
