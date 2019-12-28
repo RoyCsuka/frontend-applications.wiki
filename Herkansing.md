@@ -25,6 +25,15 @@ De logo's van hieronder waren nog niet klikbaar maar dat probleem is nu verholpe
 
 ![Logo's nu klikbaar](https://i.gyazo.com/3898b67d67262cf3cbc8c1a7d1763f2f.png)
 
+# Extra functionaliteiten
+## Filteren en sorteren (eerste versie)
+Hieronder is een filter en sorteer functie te zien. Deze functies heb ik toegevoegd voor de herkansing omdat ik nu zeker weten hoger ga scoren. De eerste versie van het filteren ben ik erg trots op alleen wat mijn niet had bedacht is dat ik nog niet kan filteren op alle landen en om dit dynamisch te maken zou ik dit niet custom moeten doen.
+
+![Gifje extra functionaliteiten](https://i.gyazo.com/87d55519db6791ab23c2e51d410cc132.gif)
+
+## Filteren en sorteren (Uiteindelijk versie)
+Om het dynamisch te maken heb ik het anders opgelost (zie je gifje hieronder).
+
 # Volledige reflectie
 ## Wat is Vue.js?
 Met Vue kun je componenten inladen zonder de pagina hoeven te verversen. Componenten kun je zien als groepen HTML. Met Vue.js maak je je website sneller en zorg je voor verborgen content die ingeladen kan worden zonder een internet verbinding. Vue is een framework die HTML, CSS en JavaScript heeft samengevoegd en als deelblokken inlaad op je pagina.
@@ -57,4 +66,4 @@ Vue is ten opzichte van de andere Frameworks waar andere groepen mee hebben gewe
 # Conclusie
 Puntje bij paaltje moet je het framework gebruiken die jouw het beste ligt. Gebruik het framework die het beste past bij het project en waar jij het fijnst in werkt. Uiteindelijk gaat over een persoonlijke voorkeur en de developers zijn keuze in welk framework hij gaat werken. Wel had ik verwacht dat ik er meer uit kon halen maar heb ik wel een klein beetje kunnen proeven hoe het in elkaar steekt. Erg leerzame twee weken!
 
-Als ik meer de tijd had gekregen om dit verder uit te werken had ik nog wat gedaan met data transformeren of filteropties. 
+Nu ik meer tijd heb gehad voor deze herkansing heb ik functionaliteiten erin kunnen voegen die ik had willen toevoegen tijdens de eerste beoordeling. Hierdoor heb ik een beter idee wat ik met vue.js kan en waarom het handig is om in een framework te werken. Het was namelijk niet veel moeite om met vue erachter te komen hoe filteren werkt als je alles rustig door leest en de code begrijpt die er staat. Door dit zo te doen heb ik het wel voor elkaar kunnen krijgen omdat ik nu ook minder tijdsdruk voel en omdat ik meer geduld heb om een functionaliteit erin te verwerken.
