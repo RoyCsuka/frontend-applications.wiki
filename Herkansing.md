@@ -4,7 +4,7 @@
 - Maak de logo's klikbaar van de museums.
 - Schrijf je reflectie af.
 
-## Verandering van de nesting
+## Oude nesting
 Zoals je hieronder ziet is de nesting van de component "sideBar.vue" in "TheData.vue" gedaan zonder enige doeleinde.
 ### App.vue is hieronder te zien
 
@@ -14,6 +14,7 @@ Zoals je hieronder ziet is de nesting van de component "sideBar.vue" in "TheData
 
 ![nesting app.vue](https://i.gyazo.com/1cdc02966c28e3c3455cb057483ceb68.png)
 
+## Huidige nesting
 Zoals hieronder te zien is heb ik nu beide componenten in App.vue gedaan zoals hoort.
 
 ![geen nesting app.vue](https://i.gyazo.com/b44d2062b18bbe65f7a247d58d95c80d.png)
