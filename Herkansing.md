@@ -34,6 +34,8 @@ Hieronder is een filter en sorteer functie te zien. Deze functies heb ik toegevo
 ## Filteren en sorteren (Uiteindelijk versie)
 Om het dynamisch te maken heb ik het anders opgelost (zie je gifje hieronder).
 
+![Gifje filteren en sorteren final](https://i.gyazo.com/1a08c41ea091dde02ad87b73a4e3c87c.gif)
+
 # Volledige reflectie
 ## Wat is Vue.js?
 Met Vue kun je componenten inladen zonder de pagina hoeven te verversen. Componenten kun je zien als groepen HTML. Met Vue.js maak je je website sneller en zorg je voor verborgen content die ingeladen kan worden zonder een internet verbinding. Vue is een framework die HTML, CSS en JavaScript heeft samengevoegd en als deelblokken inlaad op je pagina.
