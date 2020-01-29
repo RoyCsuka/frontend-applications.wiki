@@ -1,4 +1,4 @@
-# De feedback
+# De feedback (Danny)
 - Verander de nesting van je componenten.
    - De header zat in een component met daarin de sidebar. 
 - Maak de logo's klikbaar van de museums.
