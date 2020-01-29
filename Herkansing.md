@@ -36,7 +36,7 @@ Hieronder is een filter en sorteer functie te zien. Deze functies heb ik toegevo
 ## Filteren en sorteren (Uiteindelijk versie)
 Om het dynamisch te maken heb ik het anders opgelost (zie je gifje hieronder).
 
-![Gifje filteren en sorteren final](https://i.gyazo.com/1a08c41ea091dde02ad87b73a4e3c87c.gif)
+![Gifje filteren en sorteren final](https://i.gyazo.com/88528cca805678195de20cc041843890.gif)
 
 # Volledige reflectie
 ## Wat is Vue.js?
