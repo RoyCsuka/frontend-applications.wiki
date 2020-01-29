@@ -1,4 +1,4 @@
-Navigatie:
+## Navigatie
 - [Concept](https://github.com/RoyCsuka/frontend-applications/wiki/Concept)
 - [SPARQL](https://github.com/RoyCsuka/frontend-applications/wiki/SPARQL)
 - [Logboek](https://github.com/RoyCsuka/frontend-applications/wiki/Logboek)
