@@ -8,12 +8,12 @@
 ## Oude nesting
 Zoals je hieronder ziet is de nesting van de component "sideBar.vue" in "TheData.vue" gedaan zonder enige doeleinde.
 ### App.vue is hieronder te zien
-In App.vue zit <TheData>
+In App.vue zit ```<TheData>```
 
 ![nesting app.vue](https://i.gyazo.com/d857e27d740a40ab3c61cb2ccc9f18a6.png)
 
 ### TheData.vue is hieronder te zien
-In <TheData> zit <sidebar>
+In ```<TheData>``` zit ```<sidebar>```
 
 ![nesting app.vue](https://i.gyazo.com/1cdc02966c28e3c3455cb057483ceb68.png)
 
